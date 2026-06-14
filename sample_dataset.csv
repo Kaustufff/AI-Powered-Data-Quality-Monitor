@@ -1,0 +1,13 @@
+id,name,age,email,city,income
+1,Aarav Sharma,29,aarav@example.com,Mumbai,75000
+2,Neha Gupta,34,neha.gupta@example.com,Delhi,82000
+3,Rohan Mehta,-4,rohan.mehta@example.com,Bengaluru,68000
+4,Priya Singh,145,priya.singh@example.com,Pune,71000
+5,Kabir Khan,41,kabir.khanexample.com,Hyderabad,95000
+6,Ananya Rao,,ananya.rao@example.com,Chennai,67000
+7,Vikram Patel,38,v.patel@example,Ahmedabad,88000
+8,Isha Verma,27,isha.verma@example.com,,72000
+9,Dev Nair,31,dev.nair@example.com,Kochi,1000000
+10,Sara Ali,24,sara.ali@example.com,Jaipur,59000
+10,Sara Ali,24,sara.ali@example.com,Jaipur,59000
+11,Manav Das,52,manav.das@example.com,Kolkata,91000
